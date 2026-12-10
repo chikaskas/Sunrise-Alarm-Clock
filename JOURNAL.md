@@ -1,9 +1,9 @@
 ---
 title: "Wall Mounted Wake Up Light"
-github: ""
+github: "https://github.com/chikaskas/Sunrise-Alarm-Clock"
 description: "Lights you can easily mount on your wall that slowly glow in the morning to wake you up."
 created_at: "2026-12-06"
-total_time: "4h"
+total_time: "16h 30m"
 ---
 
 # December 7, 2026: Researched some components
@@ -23,5 +23,51 @@ Decision: ESP12F breakout board as main controller (20-60 THB per pc) [Shopee](h
 Decision: PCF8563 module (25 THB per pc) [Shopee] (https://shopee.co.th/Pcf8563-Pcf8563T-8563-Iic-%E0%B9%82%E0%B8%A1%E0%B8%94%E0%B8%B9%E0%B8%A5%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2-Rtc-Ds3231-At24C32-3-.-3-V-i.139632720.6458852667?xptdk=2e7b7300-bcfb-450f-ba2d-07ffaec2fd8a)
 
 ![Picture of 20 baht ESP12F breakout board listing](https://fabricate.hackclub-assets.com/a6e9e3775cbdfc98cca9fbeae3ce29dd1db168b89af184ff3742dc84dee6c489/image-png/Screenshot%202026-12-07%20at%2013.52.27.png)
+
+**Total time spent: 4h**
+
+# December 8, 2026: Started schematics
+
+Finished picking core components for control module and started PCB schematics. I learned about bootstrapping which refers to pulling certain logic levels to certain pins on a microcontroller. I found I need to pull the EN pin high to keep the ESP on and GPIO0 determines how the ESP boots and other things like that.
+
+![](https://fabricate.hackclub-assets.com/0ffa53bb09ea6450c05f47e44e80306230051586964c337a98ceb75caec70f34/image-png/Screenshot%202026-12-08%20at%2012.28.14.png)
+
+**Total time spent: 1h**
+
+# December 8, 2026: Continued PCB Schematic
+
+Made sure my boot strap pins were correct. Then added 4 push buttons for soft reset, hard reset, boot, and general purpose. Then researched pins needed for programming using my Orpheus pico and mapped pins to connectors in way that allows me to easily plug in my pico and program easily. Finally I got Claude to 'peer-review' it and then I fixed the little mistakes (biggest mistake being I didn't have a push button for BOOT before).
+
+![](https://fabricate.hackclub-assets.com/a799da72b2025149945441574831832cdedb216f372458589e5923e1c5008e79/image-png/Screenshot%202026-12-08%20at%2017.53.14.png)
+
+**Total time spent: 3h**
+
+# December 10, 2026: Redo Schematic
+
+I decided to design my programming pin connectors for an ESP-C3 SuperMini instead of my Orpheus pico for a few reasons: the SuperMini is standard while Orpheus pico is custom (other ppl might not have it); in order to get the 5V and the 5 GPIO pins I wanted on the pico, I would have to use like 16 pins which would have been a bit ugly; also the SuperMini would allow a cool wireless flashing feature if I wanted later. I could still program it using the pico using a breadboard but it just wont be a simple plug-in, I will have to jumper wire the right pins to the right things.
+
+My schematic was already a bit messy and then it got really really messy after I changed the pinout from for pico to for C3. So I decided to redo the schematic and make it much cleaner now that I knew what I was doing (before I was still learning about the different pins and stuff). This time I am going to use labels a lot more rather than just wires to keep the schematic organised.
+
+Schematic before:
+![](https://fabricate.hackclub-assets.com/75a5a4b30e66079263b4426c75493248606283f48745f1c5aa7ec44e13999c08/image-png/Screenshot%202026-12-10%20at%2009.10.40.png)
+
+Schematic after:
+![](https://fabricate.hackclub-assets.com/feb9bd2e645f34fd4bae0aa71c26efe5a982614ac7970fb50b74ff2555abbd47/image-png/Screenshot%202026-12-10%20at%2009.44.27.png)
+
+**Total time spent: 4h 30m**
+
+# December 10, 2026: Almost finished schematic and made custom footprint
+
+I almost finished the schematic. I got Chat GPT to verify it but I haven't finished responding to its questions and recommended changes. I have little things to do left like decide a capacitor type and value and then I can assign all the footprints and do a final check.
+
+![](https://fabricate.hackclub-assets.com/22b67fc6099700e4bf9c42623b0f0fecd6dcb7661b9c62d9f9aba59c907c222f/image-png/Screenshot%202026-12-10%20at%2017.48.45.png)
+
+I also asked Chat GPT to help me make a custom footprint for the buck converter, which it did, but it also MADE the entire footprint. I asked it how it knew the dimensions and spacing of the pads and stuff (which I didn't know myself) and it said it estimated. So then I had the idea to make a 'flexible footprint' where each solder pad is not a typical circle but a big rectangle around where I think the solder points would land so that I didn't have to worry about fitting the footprint exactly (there are no documented dimensions or available foot print for that module, at least that I or Chat GPT could find). I figured drawing and sending a picture would be the best way to communicate the idea so thats what I did.
+
+![](https://fabricate.hackclub-assets.com/b58086d12cd11094dee590690b1f5f80790ecd3a3e4db476cbfb95b83cbfdff9/image-jpeg/WhatsApp%20Image%202026-12-10%20at%2017.50.51.jpeg)
+
+It made the footprint for me but there were some modifications I needed to make and it also made an error in its footprint 'code' that it fixed after I told it. Then when I put the footprint on the PCB to see if it looked correct, I found that the pins were messed up (they didn't map how I expected). So I fixed it myself manually in the footprint editor.
+
+![](https://fabricate.hackclub-assets.com/17397726271a5fe7b4380c48b85a4ed71320255fac71d74dd766e5a0e1ad6e8e/image-png/Screenshot%202026-12-10%20at%2017.49.16.png)
 
 **Total time spent: 4h**

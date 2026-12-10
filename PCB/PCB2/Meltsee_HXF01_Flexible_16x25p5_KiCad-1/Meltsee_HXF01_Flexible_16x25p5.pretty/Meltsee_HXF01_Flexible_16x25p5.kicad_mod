@@ -1,0 +1,102 @@
+(footprint "Meltsee_HXF01_Flexible_16x25p5"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Provisional oversized landing-pad footprint for Meltsee HXF-01 style 3A buck module. Physical terminal pitch remains unverified.")
+	(tags "Meltsee HXF-01 buck converter provisional flexible landing pads")
+	(property "Reference" "REF**"
+		(at 0 -14.2 0)
+		(layer "F.SilkS")
+		(uuid "eb49bd8d-6b93-451a-bf0c-c90a333dba84")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Meltsee_HXF01_Flexible"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b7a38cd6-9e82-4856-b3ad-5c167c2efdf0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8358695-0a81-4e8b-92a2-8084bf2d3e56")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9445b82d-594d-41ba-a6a7-b125525b414a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -8.25 -13)
+		(end 8.25 13)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2eada792-115b-4709-86fd-ccfa67385997")
+	)
+	(fp_rect
+		(start -6 -8.75)
+		(end 6 8.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0bf1af24-9c3b-4b27-b208-442ca98708bd")
+	)
+	(pad "1" smd rect
+		(at 5 8.75)
+		(size 6 8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "d04a568a-ac79-4d52-9f7d-3d96a613dd02")
+	)
+	(pad "2" smd rect
+		(at -5 8.75)
+		(size 6 8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "eb39d506-cf2b-415f-b1b8-37ae6105ebc6")
+	)
+	(pad "3" smd rect
+		(at -5 -8.75)
+		(size 6 8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "94ec3016-f410-4fce-b7f2-f514e890438e")
+	)
+	(pad "4" smd rect
+		(at 5 -8.75)
+		(size 6 8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "7c8d5729-1912-4fe3-ae82-9d761b5ad221")
+	)
+	(embedded_fonts no)
+)

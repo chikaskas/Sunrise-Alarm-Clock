@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Meltsee_HXF01_Flexible_16x25p5")(type "KiCad")(uri "${KIPRJMOD}/Meltsee_HXF01_Flexible_16x25p5_KiCad-1/Meltsee_HXF01_Flexible_16x25p5.pretty")(options "")(descr ""))
+)
