@@ -3,7 +3,7 @@ title: "Wall Mounted Wake Up Light"
 github: "https://github.com/chikaskas/Sunrise-Alarm-Clock"
 description: "Lights you can easily mount on your wall that slowly glow in the morning to wake you up."
 created_at: "2026-12-06"
-total_time: "24h"
+total_time: "29h"
 ---
 
 # December 7, 2026: Researched some components
@@ -89,3 +89,13 @@ Outcomes:
 ![](https://fabricate.hackclub-assets.com/9a95455c75e3bae39fd3a40347fde081602a0e08857007526f7e21e9c5afb2ae/image-png/Screenshot%202026-12-13%20at%2010.01.45.png)
 
 **Total time spent: 7h 30m**
+
+# December 13, 2026: Finished the PCB
+
+Finished routing the entire PCB. Also finished useful silkscreens and stuff. Placed parts on both sides to ease up soldering (so it's not that crowded). DRC passed with no errors and a few warnings like silkscreen cut off bc my ESP12F's antenna hangs off the PCB (for better antenna reliability and also it was more convenient). I also changed some things in the schematic.
+
+![](https://fabricate.hackclub-assets.com/9b539667978d60d536da231af1a25811f79f522187959041110d031cba92b003/image-png/Screenshot%202026-12-13%20at%2015.55.42.png)
+
+What's left now it to get it reviewed by AI and maybe even people in the Slack's Fabricate channel and other friends.
+
+**Total time spent: 5h**
