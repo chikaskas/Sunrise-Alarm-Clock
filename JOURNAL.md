@@ -3,7 +3,7 @@ title: "Wall Mounted Wake Up Light"
 github: "https://github.com/chikaskas/Sunrise-Alarm-Clock"
 description: "Lights you can easily mount on your wall that slowly glow in the morning to wake you up."
 created_at: "2026-12-06"
-total_time: "16h 30m"
+total_time: "24h"
 ---
 
 # December 7, 2026: Researched some components
@@ -71,3 +71,21 @@ It made the footprint for me but there were some modifications I needed to make 
 ![](https://fabricate.hackclub-assets.com/17397726271a5fe7b4380c48b85a4ed71320255fac71d74dd766e5a0e1ad6e8e/image-png/Screenshot%202026-12-10%20at%2017.49.16.png)
 
 **Total time spent: 4h**
+
+# December 13, 2026: A lot of various things
+
+I'v done a lot of different things since last journal entry.
+
+I confirmed my schematic with multiple AIs and made any necessary changes. That included some electrical safety like adding diodes and changing the 3.3V supply method.
+
+Also after talking to my friend, I reconsidered outsourcing the assembly to JLCPCB (PCBA). My friend forgot the cost so I researched and tried my unrouted PCB in JLCPCB's website. Turned out it would cost a fixed fee of 8 USD for common parts only and 25 USD for more parts (my ESP12F was under the 'extended' part list so it was 25). The parts were also either the same price or more expensive on JLCPCB as the ESP was 20-60 THB on Shopee while JLCPCB was about 2.14 USD or something (about 70 THB). The most important factor was the 8 USD fee weighed against me having to hand solder the SMD ESP12F's 2mm thin pads (never done anything like it before) but also getting better at soldering. I can probably ask a friend to help me soldering if I really can't do it myself.
+
+I also did other things but I can't remember them rn. I should have kept a note or journalled sooner.
+
+Outcomes:
+- Final schematic complete. (I am aware things don't always go as planned and might need changing)
+- Decision: No PCB assembly, I hand solder.
+
+![](https://fabricate.hackclub-assets.com/9a95455c75e3bae39fd3a40347fde081602a0e08857007526f7e21e9c5afb2ae/image-png/Screenshot%202026-12-13%20at%2010.01.45.png)
+
+**Total time spent: 7h 30m**
